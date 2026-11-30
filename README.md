@@ -91,7 +91,7 @@
 Your contributions, as a Galaga-style space battle — updated daily by GitHub Actions.
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@ab3346fc3ba28632cd32bfebca77f2aa521a2061/assets/space-shooter.gif" width="100%" alt="space shooter">
+  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@652250cbdaf5d6f09c240e697f742c607c5ae10c/assets/space-shooter.gif" width="100%" alt="space shooter">
 </p>
 
 <p align="center">
