@@ -78,8 +78,8 @@
 ## <img src="https://api.iconify.design/tabler/chart-bar.svg?color=%231d4ed8" width="20" align="bottom" alt="">&nbsp;GitHub Stats
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@82d984cfaf30c1850f9f0f5cfb1ec235fbc5d498/profile/stats.svg" alt="stats">
-  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@82d984cfaf30c1850f9f0f5cfb1ec235fbc5d498/profile/top-langs.svg" alt="langs">
+  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@f92371f82f182c0644fe65ea21fdf450572bb744/profile/stats.svg" alt="stats">
+  <img src="https://cdn.jsdelivr.net/gh/Dreamt0511/Dreamt0511@f92371f82f182c0644fe65ea21fdf450572bb744/profile/top-langs.svg" alt="langs">
 </div>
 
 <div align="center">
